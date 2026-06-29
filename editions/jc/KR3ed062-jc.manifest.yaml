@@ -1,0 +1,100 @@
+canonical_identifier: bkk:krp/KR3ed062/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ed062/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫方絜度
+  identifiers:
+    krp: KR3ed062
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed062.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ed062_000-jc.yaml, hash: 'sha256:b2db61cb17c18f214ac69c94d66cde4f13aa92b428ae3e0d1efea2f880beca6a'}
+  - {seq: 1, filename: KR3ed062_001-jc.yaml, hash: 'sha256:64aee9e2141ed7426ae2155db7dbb7473a173ea8dd628884db49ec3f69c53b37'}
+  - {seq: 2, filename: KR3ed062_002-jc.yaml, hash: 'sha256:02963227015a50c36f2aaa1832cc6758ddf7e63583cc43d521a37fe404fe96fd'}
+  - {seq: 3, filename: KR3ed062_003-jc.yaml, hash: 'sha256:e8ea48b1cbea9e93a473141869c79a251c21e0fe6f6befa3ba320fbf163453ab'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ed062_000-jc.markers.yaml, hash: 'sha256:e78cdb163cf8d5a2319b769c34d36c02473dc531844415e3c8d51028b150f376'}
+  - {seq: 1, role: markers, filename: assets/KR3ed062_001-jc.markers.yaml, hash: 'sha256:b54440da4e9a41ab33c761a3b8b9ec84e277a588b7b5f3cd63f66247627baf77'}
+  - {seq: 2, role: markers, filename: assets/KR3ed062_002-jc.markers.yaml, hash: 'sha256:87446c7a61e08e39316d2152d6574ea7b1196eeedd251bfc0b2721f201b6bef5'}
+  - {seq: 3, role: markers, filename: assets/KR3ed062_003-jc.markers.yaml, hash: 'sha256:34759bb443f03399d7d1d253a8b23afad0c5e604fa8b1d5fa39a9bb1eed31632'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ed062_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 684
+  label: 敘
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed062_jc_000-d2d6
+    span:
+    - body
+    - 316
+    - 419
+  label: 煎藥用水歌
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ed062_jc_000-d2d7
+    span:
+    - body
+    - 419
+    - 635
+  label: 服藥法則
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ed062_jc_000-d2d8
+    span:
+    - body
+    - 635
+    - 684
+  label: 丸藥法則
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed062_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 10988
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ed062_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 12842
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ed062_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 13041
+  label: 卷三
+  type: section
+  level: 1
+hash: sha256:9a1388296e4f3775ca04e0bbe4977a0229984a8be12e87a1ef9b0def554601c7
